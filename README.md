@@ -1,16 +1,17 @@
-## Hi there 👋
+Hi there 👋, I'm Keerthana Gorinkala
 
-<!--
-**keerthana7-fullstack/keerthana7-fullstack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Java Full Stack Developer | B.Tech CSE '28
 
-Here are some ideas to get you started:
+🌱 Currently Learning: Java, HTML, CSS, JavaScript
+💻 Skills: HTML | CSS | JavaScript | Java | Git & GitHub
+🎯 Goal: To become a Java Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🎓 B.Tech Computer Science Engineering - 2028 Batch
+- 💻 Passionate about Web Development and Java
+- 🌱 Learning Java Full Stack Development step by step
+- 📫 Let's connect and grow together!
+
+### Tech Stack
+- Languages: Java, HTML, CSS, JavaScript
+- Tools: Git, GitHub, VS Code
